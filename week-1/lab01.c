@@ -1,12 +1,19 @@
 #include <stdio.h>
-int main() {
-    int computer_time = 785;
+#include <stdlib.h>
+
+// กำหนดค่าคงที่ PI มีค่า 22.0/7
+#define PI 22.0/7
+
+int main()
+{
+    float radius = 1.5;
     //-------------------
-    int day = computer_time / 1440;
-    int hour = computer_time % 1440 / 60;
-    int minute = computer_time % 60;
+    float volume = (4.0/3) * PI * (radius * radius * radius);
 
-    printf("It is %d days %d hours and %d minutes.\n", day, hour, minute);
+    printf("The volume of this sphere is %.2f\n", volume);
 
+
+
+  
     return 0;
 }
