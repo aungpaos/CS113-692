@@ -1,6 +1,12 @@
 #include <stdio.h>
+int main() {
+    int computer_time = 785;
+    //-------------------
+    int day = computer_time / 1440;
+    int hour = computer_time % 1440 / 60;
+    int minute = computer_time % 60;
 
-int main()
-{
-    printf("Hello World!\n");
+    printf("It is %d days %d hours and %d minutes.\n", day, hour, minute);
+
+    return 0;
 }
