@@ -163,22 +163,22 @@
 
 // char <-> number
 
-int main(void) {
-    printf("%d %d %d\n", 'A', 'a', '0');
-    printf("%c\n", 'a' + 3);
+// int main(void) {
+//     printf("%d %d %d\n", 'A', 'a', '0');
+//     printf("%c\n", 'a' + 3);
 
-    for (int i = 0; i < 5; i++) {
-        printf("%c ", 'A' + i);
-    }
-    printf("\n");
+//     for (int i = 0; i < 5; i++) {
+//         printf("%c ", 'A' + i);
+//     }
+//     printf("\n");
 
-    printf("Enter a character: ");
-    int ch = getchar();
+//     printf("Enter a character: ");
+//     int ch = getchar();
 
-    if (ch >= '0' && ch <= '9') {
-        printf("digit, value %d\n", ch - '0');
-    } else {
-        printf("not a digit\n");
-    }
-    return 0;
-}
+//     if (ch >= '0' && ch <= '9') {
+//         printf("digit, value %d\n", ch - '0');
+//     } else {
+//         printf("not a digit\n");
+//     }
+//     return 0;
+// }
