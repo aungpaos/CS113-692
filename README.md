@@ -9,3 +9,6 @@
 - INPUT (fgets)
 - if, else if, else
 - while, for, break, continue
+
+## WEEK 3
+- Function
