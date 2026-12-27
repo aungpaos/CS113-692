@@ -12,3 +12,6 @@
 
 ## WEEK 3
 - Function
+
+## WEEK 4
+- Array
