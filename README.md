@@ -2,8 +2,11 @@
 ## 9610450264
 
 ## WEEK 1
-- How to Use Git, GitHub
+- Git, GitHub
+- Include <stdio.h>
 - Data Types
+- Printf
+- DEFINE
 
 ## WEEK 2
 - INPUT (fgets)
@@ -15,3 +18,9 @@
 
 ## WEEK 4
 - Array
+
+## WEEK 5
+- Address
+- Pointer
+- Scanf
+- Dynamic Memory Allocation (Malloc, Calloc)
